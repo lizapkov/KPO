@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/POS.csproj" />
+  </Folder>
+  <Project Path="POS.Tests/POS.Tests.csproj" />
+</Solution>
