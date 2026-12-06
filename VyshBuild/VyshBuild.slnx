@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ApiGateway/ApiGateway.csproj" />
+  </Folder>
+  <Folder Name="/src/FileAnalysis/">
+    <Project Path="src/FileAnalysis/FileAnalysis.Host.csproj" />
+  </Folder>
+  <Folder Name="/src/FileStoring/">
+    <Project Path="src/FileStoring/FileStoring.Host.csproj" />
+  </Folder>
+</Solution>
